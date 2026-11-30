@@ -284,3 +284,4 @@ step('unread-badge', unread);
 report.finishedAt = new Date().toISOString();
 writeFileSync(path.join(evidenceDir, 'evidence-report.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
 console.log('[evidence] done -> ' + evidenceDir);
+process.exitCode = 0;
