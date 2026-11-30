@@ -17,7 +17,9 @@ function walk(dir) {
       continue;
     }
     const isPageJson = full.includes(path.sep + 'pages' + path.sep) && entry.name.endsWith('.json');
-    if (entry.name.endsWith('.js') || entry.name.endsWith('.js.map') || entry.name.endsWith('.d.ts') || isPageJson) {
+    // app-mock.js 是手写的交付文件（本地 mock 拦截层），不是 ts 构建产物，必须保留
+    const isHandwritten = entry.name === 'app-mock.js';
+    if (!isHandwritten && (entry.name.endsWith('.js') || entry.name.endsWith('.js.map') || entry.name.endsWith('.d.ts') || isPageJson)) {
       fs.rmSync(full, { force: true });
       removed += 1;
     }

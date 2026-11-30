@@ -1,3 +1,5 @@
+// 构建产物：mock 开关打开时先装接口拦截层，再执行 app.js -- mock-boot
+require('./app-mock.js');
 exports.FAB_EVENTS = void 0;
 const butler_fab_behavior_1 = require("./behaviors/butler-fab-behavior");
 Object.defineProperty(exports, "FAB_EVENTS", { enumerable: true, get: function () { return butler_fab_behavior_1.FAB_EVENTS; } });

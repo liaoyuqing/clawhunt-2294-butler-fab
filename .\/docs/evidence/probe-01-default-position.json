@@ -12,16 +12,7 @@
       "width": 58.239585876464844,
       "height": 58.239585876464844
     },
-    "badge": {
-      "id": "",
-      "dataset": {},
-      "left": 360.339599609375,
-      "right": 376.339599609375,
-      "top": 526.6000366210938,
-      "bottom": 542.6000366210938,
-      "width": 16,
-      "height": 16
-    },
+    "badge": null,
     "button": {
       "id": "",
       "dataset": {
@@ -55,7 +46,7 @@
       "bottom": 83.2,
       "opacity": 1
     },
-    "at": 1796030451636
+    "at": 1796032646244
   },
   "page": {
     "route": "pages/index/index",
@@ -113,8 +104,8 @@
       "inset": 16.64,
       "bottom": 83.2,
       "opacity": 1,
-      "showBadge": true,
-      "unreadCount": 2,
+      "showBadge": false,
+      "unreadCount": 0,
       "entryPage": "pages/index/index",
       "ctxId": "",
       "showRoot": true

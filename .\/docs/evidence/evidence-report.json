@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-30T09:20:37.273Z",
+  "startedAt": "2026-11-30T09:57:07.290Z",
   "project": "E:\\AI接单\\Clawhunt-2\\delivery\\work\\2294\\repo",
   "steps": [
     {
@@ -8,7 +8,7 @@
         "ok": true,
         "bottomRpx": 160
       },
-      "at": "2026-11-30T09:20:53.746Z"
+      "at": "2026-11-30T09:57:28.260Z"
     },
     {
       "name": "drag-and-snap",
@@ -16,7 +16,7 @@
         "edge": "left",
         "inset": 0
       },
-      "at": "2026-11-30T09:21:34.963Z"
+      "at": "2026-11-30T09:57:38.340Z"
     },
     {
       "name": "cross-page-keep",
@@ -24,7 +24,7 @@
         "edge": "left",
         "ctx": "evt_8f21c0d4"
       },
-      "at": "2026-11-30T09:21:46.856Z"
+      "at": "2026-11-30T09:57:50.228Z"
     },
     {
       "name": "signup-bar-clearance",
@@ -32,7 +32,7 @@
         "gapPx": 103.99,
         "barHeightPx": 126
       },
-      "at": "2026-11-30T09:21:50.320Z"
+      "at": "2026-11-30T09:57:53.528Z"
     },
     {
       "name": "event-detail-jump",
@@ -40,9 +40,9 @@
         "url": "pages/butler/chat?entry_page=pages%2Fevent-detail%2Fevent-detail&ctx=evt_8f21c0d4",
         "entryPage": "pages/event-detail/event-detail",
         "ctx": "evt_8f21c0d4",
-        "at": 1796030515056
+        "at": 1796032678056
       },
-      "at": "2026-11-30T09:22:00.008Z"
+      "at": "2026-11-30T09:58:02.797Z"
     },
     {
       "name": "scroll-opacity",
@@ -50,7 +50,7 @@
         "immediately": 0.6,
         "after": 1
       },
-      "at": "2026-11-30T09:22:20.398Z"
+      "at": "2026-11-30T09:58:21.475Z"
     },
     {
       "name": "excluded-pages",
@@ -60,16 +60,16 @@
         "pages/ticket/ticket=hidden",
         "pages/staff/scan=hidden"
       ],
-      "at": "2026-11-30T09:23:10.626Z"
+      "at": "2026-11-30T09:59:09.037Z"
     },
     {
       "name": "unread-badge",
       "value": {
-        "showBadge": true,
-        "unreadCount": 2
+        "showBadge": false,
+        "unreadCount": 0
       },
-      "at": "2026-11-30T09:23:19.385Z"
+      "at": "2026-11-30T09:59:17.747Z"
     }
   ],
-  "finishedAt": "2026-11-30T09:23:19.386Z"
+  "finishedAt": "2026-11-30T09:59:17.747Z"
 }

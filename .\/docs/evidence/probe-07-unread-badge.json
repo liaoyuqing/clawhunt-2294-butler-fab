@@ -1,7 +1,17 @@
 {
   "scenario": "unread-badge",
-  "unread": {
+  "endpoint": "GET /api/mini/butler/unread",
+  "mock": "miniprogram/app-mock.js（本地回填 { data: { unread: 2 } }）",
+  "captured": {
+    "route": "pages/index/index",
     "showBadge": true,
-    "unreadCount": 2
+    "unreadCount": 2,
+    "unreadRequests": [
+      {
+        "url": "https://mock.local/api/mini/butler/unread",
+        "at": 1796033276943
+      }
+    ],
+    "at": 1796033281367
   }
 }

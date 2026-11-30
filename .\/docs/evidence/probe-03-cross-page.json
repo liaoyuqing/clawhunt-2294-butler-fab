@@ -57,8 +57,8 @@
       "inset": 12.48,
       "bottom": 147.68,
       "opacity": 1,
-      "showBadge": true,
-      "unreadCount": 2,
+      "showBadge": false,
+      "unreadCount": 0,
       "entryPage": "pages/event-detail/event-detail",
       "ctxId": "evt_8f21c0d4",
       "showRoot": true

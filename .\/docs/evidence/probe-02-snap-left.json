@@ -56,8 +56,8 @@
       "inset": 12.48,
       "bottom": 83.2,
       "opacity": 1,
-      "showBadge": true,
-      "unreadCount": 2,
+      "showBadge": false,
+      "unreadCount": 0,
       "entryPage": "pages/index/index",
       "ctxId": "",
       "showRoot": true
