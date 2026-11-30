@@ -50,6 +50,10 @@ for (const file of walk(srcRoot)) {
   compiled += 1;
 }
 
+// 组件声明文件（{ "component": true }）是源码的一部分，不走构建产物忽略规则
+const componentJson = path.join(srcRoot, 'components', 'butler-fab', 'butler-fab.json');
+if (fs.existsSync(componentJson)) fs.writeFileSync(componentJson, fs.readFileSync(componentJson, 'utf8'), 'utf8');
+
 const appJson = JSON.parse(fs.readFileSync(path.join(srcRoot, 'app.json'), 'utf8'));
 const fabComponent = appJson.globalComponents && appJson.globalComponents['butler-fab'];
 let pageJsonCount = 0;
