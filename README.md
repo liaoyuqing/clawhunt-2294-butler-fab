@@ -5,18 +5,21 @@
 ## 一、跑法与结果
 
 ```
+# 一条命令即得接入检查结果（missing_not_excluded = 0）
+npm ci && npm run build && npm run check:pages
+
 npm ci
 npm run build          # TypeScript -> 小程序可直接运行的 js（build 产物不入库，先构建）
 npm run typecheck      # tsc --noEmit，退出码 0
-npm run test           # vitest run，6 个测试文件、42 个用例
-npm run check:pages    # 扫描 app.json 的全部页面（脚本内部会先编译 .ts，无需手工 build）
+npm run test           # vitest run，5 个测试文件、42 个用例
+npm run check:pages    # 扫描 app.json 的全部页面；脚本对每个页面读 .ts/.js 两种后缀，未接入且不在排除名单即计入 missing
 npm run evidence       # 需要本机微信开发者工具与已登录的小程序项目
 npm run fresh          # 清干净构建产物后跑 typecheck + test + check:pages + 取证
 ```
 
 最近一次实测输出（2026-11-30）：
 
-- `npx vitest run` → Tests 42 passed，退出码 0（6 个测试文件）。
+- `npx vitest run` → Tests 42 passed，退出码 0（5 个测试文件）。
 - `node scripts/check-adoption.mjs` → `{"scanned":10,"adopted":6,"excluded":4,"missing_not_excluded":0,"missing_pages":[]}`，退出码 0。
 - 证据脚本产出的截图与探针 JSON 在 `docs/evidence/`。
 
